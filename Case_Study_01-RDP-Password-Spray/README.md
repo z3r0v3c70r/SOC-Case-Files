@@ -1,1 +1,0 @@
-All logs, hostnames, IP addresses, and credentials referenced in this investigation are synthetic and generated within an isolated lab environment for training and portfolio purposes. No production systems, real organizational data, or actual client environments are represented. Any resemblance to real infrastructure is coincidental.
