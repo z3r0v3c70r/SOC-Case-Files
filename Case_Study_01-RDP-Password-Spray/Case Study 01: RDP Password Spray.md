@@ -27,6 +27,15 @@ An attacker gained access to FIN-SRV01 through a password spraying attack over R
 - **Possible impact:** the attacker could read and exfiltrate finance data on FIN-SRV01, including employee and client information. t.zip may be a tool for further access.
 - **Unknown:** what t.zip contains, what the PowerShell command did, whether data left the server, and whether the attacker accessed other accounts or hosts.
 
+## Indicators of Compromise
+| Type | Value | Role in the attack |
+|---|---|---|
+| IP | 203.0.113.45 | Password spray source; successful RDP login as svc_backup |
+| IP | 198.51.100.7 | Hosted t.zip; downloaded to FIN-SRV01 with certutil |
+| Account | svc_backup | Compromised via password spraying; used to run whoami /all, encoded PowerShell and certutil |
+| Host | FIN-SRV01 | Target of the RDP spray; t.zip downloaded to C:\Users\Public |
+| File | C:\Users\Public\t.zip | Downloaded from 198.51.100.7 with certutil; contents unknown |
+
 ## Containment, Eradication and Recovery
 
 **Containment**
