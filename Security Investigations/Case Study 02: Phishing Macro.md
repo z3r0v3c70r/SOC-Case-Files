@@ -5,6 +5,7 @@
 This investigation uses simulated lab data for learning and portfolio purposes. No real company logs or data are included.
 
 ## Summary
+At 14:05:37 UTC, j.reyes on HR-WS07 opened a malicious .docm file from the look-alike domain billing@inv0ice-portal.com. The file launched PowerShell, which connected to 45.137.21.9 on port 443 and downloaded upd.exe to AppData\Roaming. The j.reyes account was disabled, HR-WS07 was isolated, and 45.137.21.9 was blocked. What upd.exe did is still unknown.
 
 ## Timeline (UTC)
 
