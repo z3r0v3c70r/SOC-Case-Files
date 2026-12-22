@@ -16,8 +16,8 @@ by an actor who already had access to TARGET.
 ## Timeline (EST)
 | Time     | What happened                                      | What it means                                               |
 |----------|----------------------------------------------------|-------------------------------------------------------------|
-| 12:00:01 | whoami executed on TARGET from 10.10.10.131         | Reconnaissance of the user context by an actor inside (T1033) |
-| 12:20:01 | ipconfig /all executed on TARGET from 10.10.10.131  | Reconnaissance of the host's network configuration (T1016)  |
+| 12:00:01 | whoami executed on TARGET from xx.xx.xx.131         | Reconnaissance of the user context by an actor inside (T1033) |
+| 12:20:01 | ipconfig /all executed on TARGET from xx.xx.xx.131  | Reconnaissance of the host's network configuration (T1016)  |
 
 ## Scope and Impact
 - Affected host: TARGET
@@ -32,7 +32,7 @@ by an actor who already had access to TARGET.
 ## Indicators of Compromise
 | Type | Value        | Role in the attack                                     |
 |------|--------------|--------------------------------------------------------|
-| IP   | 10.10.10.131 | Internal source of the discovery commands on TARGET    |
+| IP   | xx.xx.xx.131 | Internal source of the discovery commands on TARGET    |
 
 Note: whoami and ipconfig are built-in Windows tools, not blockable
 indicators. This activity is best caught by behavioral detection, not IOC
@@ -43,7 +43,7 @@ matching.
 **Containment**
 - Account: disable labadmin on TARGET.
 - Host: isolate TARGET from the network, keep it powered on.
-- Network: block and monitor traffic from internal source IP 10.10.10.131.
+- Network: block and monitor traffic from internal source IP xx.xx.xx.131.
 
 **Eradication**
 - Check TARGET for persistence created around the recon activity: new
@@ -55,4 +55,4 @@ matching.
 - Account: reset the labadmin password and re-enable the account.
 - Host: reconnect TARGET once eradication comes back clean.
 - Watch for: repeat discovery activity (whoami, ipconfig) and traffic from
-  10.10.10.131
+  xx.xx.xx.131
