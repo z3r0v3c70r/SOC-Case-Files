@@ -30,3 +30,7 @@ Attacker activity is mapped to MITRE ATT&CK techniques.
 All cases use simulated or home lab data. No real company data is included. Please read the disclaimer in this repository.
 
 New cases are added as they are completed.
+
+## Copyright
+
+Copyright © 2026 J Pagani. All rights reserved. You are welcome to read these cases. Copying, republishing or reusing them needs written permission. See [LICENSE](LICENSE).
