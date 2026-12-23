@@ -8,7 +8,7 @@ included.
 
 ## Summary
 On 2026-12-21 at 12:00:01 EST, discovery commands were executed on host
-TARGET. The commands originated from internal IP 10.10.10.131. The commands
+TARGET. The commands originated from internal IP xx.xx.xx.131. The commands
 run were whoami (to identify the user and privileges) and ipconfig /all (to
 enumerate the host's network configuration). This indicates reconnaissance
 by an actor who already had access to TARGET.
