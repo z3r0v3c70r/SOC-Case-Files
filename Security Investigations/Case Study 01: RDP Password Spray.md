@@ -1,4 +1,4 @@
-# Scenario 01: RDP Password Spray on FIN-SRV01
+# Case Study 01: RDP Password Spray on FIN-SRV01
 
 ## Data Notice
 
