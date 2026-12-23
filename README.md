@@ -13,6 +13,12 @@ Examples of the activity covered:
 - Suspicious commands and PowerShell activity
 - Reconnaissance inside a network
 
+## Cases
+
+- [Case Study 01: RDP Password Spray](Security%20Investigations/Case%20Study%2001%3A%20RDP%20Password%20Spray.md)
+- [Case Study 02: Phishing Macro](Security%20Investigations/Case%20Study%2002%3A%20Phishing%20Macro.md)
+- [Case Study 03: Internal Host Recon](Security%20Investigations/Case%20Study%2003%3A%20Internal%20Host%20Recon.md)
+
 ## What you will read in each case
 
 | Section | What it tells you |
@@ -30,6 +36,10 @@ Attacker activity is mapped to MITRE ATT&CK techniques.
 All cases use simulated or home lab data. No real company data is included. Please read the disclaimer in this repository.
 
 New cases are added as they are completed.
+
+## Portfolio
+
+More about my work: [z3r0v3c70r.github.io](https://z3r0v3c70r.github.io)
 
 ## Copyright
 

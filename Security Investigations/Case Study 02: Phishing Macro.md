@@ -1,4 +1,4 @@
-# Scenario 02: Phishing Macro on HR-WS07
+# Case Study 02: Phishing Macro on HR-WS07
 
 ## Data Notice
 
